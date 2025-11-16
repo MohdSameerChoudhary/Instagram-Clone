@@ -103,7 +103,7 @@ const Home = () => {
           <video
             className="video-el"
             src={item.src}
-            muted 
+            
             loop
             playsInline
             preload="metadata"
