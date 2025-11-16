@@ -1,0 +1,29 @@
+/* Centralized theme variables with light/dark modes following system preference */
+:root{
+  --bg: #f7f7fb;
+  --text: #111827;
+  --muted: #6b7280;
+  --card: #ffffff;
+  --primary: #2563eb;
+  --primary-contrast: #ffffff;
+  --input-bg: #ffffff;
+  --input-border: #e6e9ef;
+  --shadow: 0 6px 18px rgba(16,24,40,0.08);
+}
+
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg: #0b1220;
+    --text: #e6eef8;
+    --muted: #9aa6b2;
+    --card: #071022;
+    --primary: #60a5fa;
+    --primary-contrast: #0b1220;
+    --input-bg: #071022;
+    --input-border: #142235;
+    --shadow: 0 10px 30px rgba(2,6,23,0.6);
+  }
+}
+
+/* small utility */
+.visually-hidden{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
